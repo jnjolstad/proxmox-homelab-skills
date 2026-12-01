@@ -1,0 +1,103 @@
+{
+  "data": [
+    {
+      "id": "node/pve1",
+      "type": "node",
+      "node": "pve1",
+      "status": "online",
+      "cpu": 0.125,
+      "maxcpu": 8,
+      "mem": 8589934592,
+      "maxmem": 17179869184,
+      "disk": 42949672960,
+      "maxdisk": 107374182400
+    },
+    {
+      "id": "node/pve2",
+      "type": "node",
+      "node": "pve2",
+      "status": "online",
+      "cpu": 0.5,
+      "maxcpu": 4,
+      "mem": 15032385536,
+      "maxmem": 16106127360,
+      "disk": 96636764160,
+      "maxdisk": 107374182400
+    },
+    {
+      "id": "qemu/100",
+      "type": "qemu",
+      "vmid": 100,
+      "name": "web-01",
+      "node": "pve1",
+      "status": "running",
+      "cpu": 0.03,
+      "maxcpu": 2,
+      "mem": 1020054732,
+      "maxmem": 1073741824,
+      "disk": 0,
+      "maxdisk": 21474836480
+    },
+    {
+      "id": "qemu/101",
+      "type": "qemu",
+      "vmid": 101,
+      "name": "db-01",
+      "node": "pve1",
+      "status": "stopped",
+      "mem": 0,
+      "maxmem": 4294967296,
+      "disk": 0,
+      "maxdisk": 53687091200
+    },
+    {
+      "id": "lxc/200",
+      "type": "lxc",
+      "vmid": 200,
+      "name": "dns",
+      "node": "pve2",
+      "status": "running",
+      "cpu": 0.01,
+      "maxcpu": 1,
+      "mem": 536870912,
+      "maxmem": 1073741824,
+      "disk": 1073741824,
+      "maxdisk": 8589934592
+    },
+    {
+      "id": "qemu/300",
+      "type": "qemu",
+      "vmid": 300,
+      "name": "boundary",
+      "node": "pve2",
+      "status": "Running",
+      "mem": 900,
+      "maxmem": 1000
+    },
+    {
+      "id": "storage/pve1/local",
+      "type": "storage",
+      "storage": "local",
+      "node": "pve1",
+      "status": "available",
+      "plugintype": "dir",
+      "disk": 42949672960,
+      "maxdisk": 107374182400
+    },
+    {
+      "id": "storage/pve2/nfs-backup",
+      "type": "storage",
+      "storage": "nfs-backup",
+      "node": "pve2",
+      "status": "available",
+      "plugintype": "nfs",
+      "disk": 90194313216,
+      "maxdisk": 100000000000
+    },
+    {
+      "id": "pool/homelab",
+      "type": "pool",
+      "pool": "homelab"
+    }
+  ]
+}
