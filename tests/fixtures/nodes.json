@@ -1,0 +1,36 @@
+{
+  "data": [
+    {
+      "node": "pve1",
+      "status": "online",
+      "cpu": 0.125,
+      "maxcpu": 8,
+      "mem": 8589934592,
+      "maxmem": 17179869184,
+      "disk": 42949672960,
+      "maxdisk": 107374182400,
+      "uptime": 1234567,
+      "level": "",
+      "type": "node",
+      "ssl_fingerprint": "00:11:22"
+    },
+    {
+      "node": "pve2",
+      "status": "online",
+      "cpu": 0.5,
+      "maxcpu": 4,
+      "mem": 15032385536,
+      "maxmem": 16106127360,
+      "disk": 96636764160,
+      "maxdisk": 107374182400,
+      "uptime": 86400
+    },
+    {
+      "node": "pve3",
+      "status": "offline",
+      "maxcpu": 2,
+      "maxmem": 4294967296,
+      "maxdisk": 0
+    }
+  ]
+}
